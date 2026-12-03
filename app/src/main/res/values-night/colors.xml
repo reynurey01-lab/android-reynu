@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="bkk_blue">#B6C1FF</color>
+    <color name="bkk_blue_light">#343B5E</color>
+    <color name="bkk_orange">#FFC15C</color>
+    <color name="bkk_red">#FF8A80</color>
+    <color name="bg_page">#121318</color>
+    <color name="text_main">#F1F0F7</color>
+    <color name="text_secondary">#B9BAC6</color>
+    <color name="placeholder">#34353E</color>
+    <color name="surface_primary">#1B1C22</color>
+    <color name="surface_card">#202127</color>
+    <color name="color_on_primary">#101220</color>
+</resources>
